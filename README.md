@@ -1,4 +1,3 @@
-Pentester | OSCP CRT
+Pentester | CRT & OSCP
 
-![IMG_6434](https://github.com/user-attachments/assets/935c8636-0f13-42c6-9514-3f56b882638c)
-
+![IMG_6434](https://github.com/user-attachments/assets/ad0bfb62-80cc-4e85-8735-2166e4b30f8f)
