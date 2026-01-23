@@ -1,6 +1,3 @@
-```bash
-#!/bin/bash
+Pentester | OSCP CRT
 
-nmap -sn -n -PE -T5 192.168.1.0/24 | grep "^Nmap scan report for" | awk '{print $5}' > targets.txt
-xargs -P 40 -I{} sudo nmap -sS -F -T5 -Pn -n -oG nmap-{} {} < targets.txt
-```
+<img width="1400" height="349" alt="image" src="https://github.com/user-attachments/assets/078a4f2b-4b46-4241-b73e-5861cd2e1dee" />
