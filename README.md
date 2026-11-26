@@ -1,3 +1,3 @@
 Pentester | CRT & OSCP
 
-<img width="2048" height="2048" alt="ethereye" src="https://github.com/user-attachments/assets/4b9914e2-f466-4851-b450-a0d285a91b63" />
+<img width="846" height="346" alt="ethereye-846x346" src="https://github.com/user-attachments/assets/42679d53-145a-45dd-97a7-8bd4ce375a52" />
