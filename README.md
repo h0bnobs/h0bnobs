@@ -1,3 +1,3 @@
 Pentester | CRT & OSCP
 
-![hippo](https://gif.fxtwitter.com/tweet_video/HXGWZFwaAAAIo07.webp)
+<img src="https://gif.fxtwitter.com/tweet_video/HXGWZFwaAAAIo07.webp" alt="hippo" width="300">
