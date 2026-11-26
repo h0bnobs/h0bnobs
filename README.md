@@ -1,3 +1,3 @@
 Pentester | CRT & OSCP
 
-[!hippo](https://images-ext-1.discordapp.net/external/XoGyqaXH38xBoAVL5PE5pSPEVx6vwSYkyAKItRARFr8/https/gif.fxtwitter.com/tweet_video/HTOT7PhbgAAZY27.webp?animated=true&width=384&height=288)
+<img width="1280" height="960" alt="change-full" src="https://github.com/user-attachments/assets/3e95972b-02ec-4fdb-945e-4524d0d7f3e2" />
