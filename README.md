@@ -1,3 +1,3 @@
 Pentester | CRT & OSCP
 
-<img width="1280" height="960" alt="change-full" src="https://github.com/user-attachments/assets/3e95972b-02ec-4fdb-945e-4524d0d7f3e2" />
+<img width="1536" height="1536" alt="played-gods-1536" src="https://github.com/user-attachments/assets/2edd6deb-d6af-4e1b-b560-286de46ab603" />
